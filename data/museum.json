@@ -11459,6 +11459,402 @@
    "photos": [],
    "photoAlt": "",
    "sample": false
+  },
+  {
+   "id": "emwwxs9xu",
+   "room": "khoanh-khac",
+   "art": "khoc",
+   "name": "Học truyện về bác cấp dưỡng",
+   "era": "26/11/2026",
+   "plan": "Học truyện về các bác cấp dưỡng",
+   "from": "24-36  cơm B trường chính",
+   "story": "Truyện về các bác cấp dưỡng",
+   "ask": "",
+   "video": "",
+   "audio": "",
+   "link3d": "",
+   "drive": "",
+   "cls": [
+    "l5f4f02"
+   ],
+   "tc": [],
+   "keeper": "",
+   "her": "",
+   "photo": "anh/152d526f0a0e9803a5cf.jpg",
+   "photos": [
+    "anh/152d526f0a0e9803a5cf.jpg",
+    "anh/c049e0e59f7e6525c826.jpg",
+    "anh/631ac021c7c8f153252f.jpg",
+    "anh/f19fadd295d36a3b6577.jpg",
+    "anh/8873aac2953790750316.jpg",
+    "anh/4d38ad25c2f1110db74b.jpg",
+    "anh/b7efa2a2d2cd832c7f72.jpg",
+    "anh/bed6dac448423aa9012d.jpg",
+    "anh/8410e2b63f9b92f2c214.jpg",
+    "anh/1e4ddc6be4d5977e7768.jpg",
+    "anh/6bb4e8fa4e1f0290cc7f.jpg"
+   ],
+   "photoAlt": "",
+   "sample": false
+  },
+  {
+   "id": "emwx2sja7",
+   "room": "khoanh-khac",
+   "art": "truong",
+   "name": "Bé đi tham quan nhà bếp.",
+   "era": "Tháng 11/2026",
+   "plan": "",
+   "from": "Lớp 25- 36 tháng A",
+   "story": "Một buổi sáng đẹp trời, cô giáo dẫn các bé đi tham quan nhà bếp của trường.\nCô giáo nhẹ nhàng dặn:\n- Các con ơi! Hôm nay cô sẽ đưa các con đi thăm nhà bếp nhé! Các con nhớ đi theo cô, không chạy lung tung và không sờ vào những đồ dùng nóng nhé!\nCác bé vui vẻ trả lời:\n- Vâng ạ!\nĐến nhà bếp, các bé nhìn thấy cô cấp dưỡng đang chuẩn bị bữa ăn. Cô mặc bộ quần áo trắng tinh, đội chiếc mũ xinh xắn.\nBé Lan chỉ vào chiếc nồi và hỏi:\n- Cô ơi! Đây là cái gì ạ?\nCô cấp dưỡng trả lời:\n- Đây là chiếc nồi dùng để nấu cơm, nấu canh cho các con đấy!\nBé Nam nhìn thấy chiếc chảo liền hỏi:\n- Còn đây là cái gì ạ?\n- Đây là chiếc chảo dùng để xào rau, rán thức ăn đấy con!\nCác bé còn nhìn thấy rất nhiều bát, đĩa, thìa và những rổ rau xanh tươi ngon.\nCô giáo nói:\n- Các con có biết ai đã nấu những bữa ăn ngon cho chúng mình không?\nCác bé đồng thanh:\n- Cô cấp dưỡng ạ!\nCô giáo ân cần nhắc nhở:\n- Các con phải biết yêu quý, kính trọng các cô cấp dưỡng. Khi đến nhà bếp, chúng mình không được tự ý chạm vào bếp, dao, nồi nóng và các đồ dùng nguy hiểm nhé!\nCác bé vui vẻ nói:\n- Chúng cháu cảm ơn các cô cấp dưỡng ạ!\nChuyến tham quan nhà bếp kết thúc. Các bé vui vẻ trở về lớp và mong muốn mỗi ngày đều được ăn những bữa cơm thật ngon.",
+   "ask": "Hàng ngày ở trường ai đã nấu những món ăn ngon cho các con ăn mỗi ngày?",
+   "video": "",
+   "audio": "",
+   "link3d": "",
+   "drive": "",
+   "cls": [
+    "l9f51b7"
+   ],
+   "tc": [],
+   "keeper": "",
+   "her": "",
+   "photo": "anh/854d7dc123e12951c384.jpg",
+   "photos": [
+    "anh/854d7dc123e12951c384.jpg",
+    "anh/d7f0d5290a79fa99ef91.jpg",
+    "anh/469addcb25099cb719a2.jpg",
+    "anh/8029018049b202587c7a.jpg",
+    "anh/a4e1253926aa62df0392.jpg",
+    "anh/8e16357d7bfc19dc5f83.jpg"
+   ],
+   "photoAlt": "Bé đi thăm quan nhà bếp",
+   "sample": false
+  },
+  {
+   "id": "emwx3969e",
+   "room": "khoanh-khac",
+   "art": "sach",
+   "name": "Bé chụp ảnh ngày hội văn hóa với các dân tộc.",
+   "era": "Tháng 11/2026",
+   "plan": "",
+   "from": "Lớp 25- 36 tháng A",
+   "story": "",
+   "ask": "Hôm nay là ngày gì vậy các con?",
+   "video": "https://drive.google.com/drive/home",
+   "audio": "",
+   "link3d": "",
+   "drive": "",
+   "cls": [
+    "l9f51b7"
+   ],
+   "tc": [],
+   "keeper": "",
+   "her": "",
+   "photo": "anh/8f399b97fb29ba450223.jpg",
+   "photos": [
+    "anh/8f399b97fb29ba450223.jpg"
+   ],
+   "photoAlt": "Bé chơi với xích đu",
+   "sample": false
+  },
+  {
+   "id": "emwyin7cu",
+   "room": "di-san",
+   "art": "sach",
+   "name": "Ngày hội dinh dưỡng của trẻ",
+   "era": "Tháng 11",
+   "plan": "",
+   "from": "Nhóm trẻ 25-36 tháng D",
+   "story": "",
+   "ask": "",
+   "video": "",
+   "audio": "",
+   "link3d": "",
+   "drive": "",
+   "cls": [
+    "lb0bde3"
+   ],
+   "tc": [],
+   "keeper": "",
+   "her": "",
+   "photo": "anh/454c438f0ab60f41f536.jpg",
+   "photos": [
+    "anh/454c438f0ab60f41f536.jpg",
+    "anh/9e9352c6a07d28ca902e.jpg",
+    "anh/6a9d98264ce0d5d6c35c.jpg",
+    "anh/791c83f6ac2a818f90a3.jpg"
+   ],
+   "photoAlt": "",
+   "sample": false
+  },
+  {
+   "id": "emwyk2quc",
+   "room": "di-san",
+   "art": "an",
+   "name": "Ngày hội dinh dưỡng của bé.",
+   "era": "Tháng 11/2026",
+   "plan": "Ngày hội dinh dưỡng",
+   "from": "Lớp 25- 36 tháng A",
+   "story": "CÂU TRUYỆN: NGÀY HỘI DINH DƯỠNG CỦA BÉ:\nSáng hôm ấy, tại trường mầm non Nông Tiến, cô giáo thông báo:\n– Các con ơi! Hôm nay trường mình tổ chức Ngày hội dinh dưỡng đấy!\nNghe cô nói, các bạn nhỏ vui mừng reo lên:\n– A! Thích quá! Thích quá!\nTại ngày hội, các bạn được gặp rất nhiều người bạn thực phẩm đáng yêu.\nĐầu tiên là bạn Cà Rốt có chiếc áo màu cam rực rỡ. Cà Rốt vui vẻ giới thiệu:\n– Xin chào các bạn! Tớ là Cà Rốt. Tớ có nhiều vitamin A, giúp đôi mắt sáng khỏe đấy!\nTiếp theo, bạn Rau Xanh nhẹ nhàng bước tới:\n– Tớ là Rau Xanh. Tớ giúp các bạn có cơ thể khỏe mạnh và bụng thật vui!\nBạn Trứng tròn xinh cũng nhanh nhẹn nói:\n– Còn tớ là Trứng. Tớ cung cấp chất đạm giúp các bạn lớn lên khỏe mạnh!\nBạn Sữa trắng thơm phức tiếp lời:\n– Tớ là Sữa. Tớ có nhiều canxi giúp xương và răng chắc khỏe!\nCuối cùng, bạn Chuối vàng tươi xuất hiện:\n– Tớ là Chuối. Tớ có nhiều chất dinh dưỡng và chất xơ, giúp các bạn tiêu hóa tốt!\nCác bạn nhỏ thích thú vỗ tay:\n– Chúng mình sẽ ăn nhiều loại thực phẩm nhé!\nCô giáo mỉm cười và nói:\n– Đúng rồi! Muốn cơ thể khỏe mạnh, các con cần ăn đủ chất, ăn nhiều loại thực phẩm, ăn rau xanh, hoa quả, uống đủ nước và giữ vệ sinh trước khi ăn nhé!\nTừ hôm đó, các bạn nhỏ lớp Hoa Sen luôn ăn ngoan, ăn đủ chất và biết yêu quý các món ăn.\nNgày hội dinh dưỡng kết thúc trong tiếng cười vui vẻ của các bạn nhỏ.",
+   "ask": "Hôm nay là ngày gì vậy các con? Chúng mình được ăn những mốn ăn gì?",
+   "video": "https://drive.google.com/drive/my-drive",
+   "audio": "",
+   "link3d": "",
+   "drive": "",
+   "cls": [
+    "l9f51b7"
+   ],
+   "tc": [],
+   "keeper": "",
+   "her": "",
+   "photo": "anh/ec45da4ee097c4cedf47.jpg",
+   "photos": [
+    "anh/ec45da4ee097c4cedf47.jpg",
+    "anh/79f0ad7348ced7047a8e.jpg",
+    "anh/9012d1fb14016f9f827e.jpg",
+    "anh/3730cb1bf1521e1276ba.jpg",
+    "anh/5a41fcc793e3637b1ca8.jpg",
+    "anh/cf2450a2f69896220cf3.jpg"
+   ],
+   "photoAlt": "Bé chơi với xích đu",
+   "sample": true
+  },
+  {
+   "id": "emwyp9l29",
+   "room": "di-san",
+   "art": "an",
+   "name": "Ngày hội dinh dưỡng của bé",
+   "era": "",
+   "plan": "",
+   "from": "",
+   "story": "Ngày hội dinh dưỡng của bé",
+   "ask": "",
+   "video": "",
+   "audio": "",
+   "link3d": "",
+   "drive": "",
+   "cls": [
+    "l5f4f02"
+   ],
+   "tc": [],
+   "keeper": "",
+   "her": "",
+   "photo": "anh/a93469bf4c10ad0368d1.jpg",
+   "photos": [
+    "anh/a93469bf4c10ad0368d1.jpg",
+    "anh/a33c77801a5809d39d4a.jpg",
+    "anh/b5bfb8f0f172c608e0ca.jpg",
+    "anh/6966e14212589ea4c81c.jpg",
+    "anh/5ed1e35612cacb47b760.jpg",
+    "anh/cc201571c34d5d42ccc1.jpg",
+    "anh/b89d59683f9cbd606926.jpg",
+    "anh/c05505dcf62e8bc41b35.jpg",
+    "anh/787bdac3d47aad25312d.jpg",
+    "anh/52c7fcbf8a150c1b13a2.jpg",
+    "anh/486e4d03955a82aafc50.jpg",
+    "anh/6bd6ad18cab6e8332030.jpg"
+   ],
+   "photoAlt": "",
+   "sample": false
+  },
+  {
+   "id": "emwyqe10h",
+   "room": "di-san",
+   "art": "sach",
+   "name": "Ngày hội dinh dưỡng của bé",
+   "era": "11/2026",
+   "plan": "Ngày hội dinh dưỡng",
+   "from": "Lớp MG 4-5T B3 Trường chính",
+   "story": "Ngày hội dinh dưỡng của bé, Các con được trải nghiệm vắt nước cam và thưởng thức các món ăn dinh dưỡng.",
+   "ask": "",
+   "video": "",
+   "audio": "",
+   "link3d": "",
+   "drive": "",
+   "cls": [
+    "l8834cf"
+   ],
+   "tc": [
+    "TC2"
+   ],
+   "keeper": "",
+   "her": "",
+   "photo": "anh/67e210065bca7119d2f8.jpg",
+   "photos": [
+    "anh/67e210065bca7119d2f8.jpg",
+    "anh/091273690cff0b0c5fb9.jpg",
+    "anh/c710433a67766e68dd9c.jpg"
+   ],
+   "photoAlt": "",
+   "sample": false
+  },
+  {
+   "id": "emx1jmwq6",
+   "room": "khoanh-khac",
+   "art": "sach",
+   "name": "Ngày hội dinh dưỡng của bé",
+   "era": "",
+   "plan": "",
+   "from": "Lớp 5-6 tuổi C1",
+   "story": "",
+   "ask": "",
+   "video": "https://youtu.be/bFb09smKHG8",
+   "audio": "",
+   "link3d": "",
+   "drive": "",
+   "cls": [
+    "l3a9b5e"
+   ],
+   "tc": [
+    "TC2"
+   ],
+   "keeper": "",
+   "her": "",
+   "photo": "",
+   "photos": [],
+   "photoAlt": "",
+   "sample": false
+  },
+  {
+   "id": "emx1s9fk1",
+   "room": "khoanh-khac",
+   "art": "sach",
+   "name": "Ngày hội dinh dưỡng của bé",
+   "era": "",
+   "plan": "",
+   "from": "",
+   "story": "🥕🍓 NGÀY HỘI DINH DƯỠNG CỦA BÉ (3–4 TUỔI) 🥦🥛\nHôm nay, các bạn nhỏ lớp 3–4 tuổi đã có một ngày hội thật rộn ràng và bổ ích! Qua hoạt động gọt rau củ quả, các con học được cách ăn uống lành mạnh, ăn đủ chất để lớn nhanh, khỏe mạnh và lanh lợi mỗi ngày. Nhìn những đôi tay bé xíu chăm chú, những nụ cười rạng rỡ của các con mà cô và ba mẹ thấy vui biết bao! 💚✨\nCảm ơn quý phụ huynh đã luôn đồng hành cùng cô và lớp trong hành trình chăm sóc, nuôi dưỡng các con lớn khôn!",
+   "ask": "",
+   "video": "",
+   "audio": "",
+   "link3d": "",
+   "drive": "",
+   "cls": [
+    "l5d20a2"
+   ],
+   "tc": [],
+   "keeper": "",
+   "her": "",
+   "photo": "",
+   "photos": [],
+   "photoAlt": "",
+   "sample": false
+  },
+  {
+   "id": "emx1sfvua",
+   "room": "khoanh-khac",
+   "art": "sach",
+   "name": "video ngày hội dinh dưỡng của bé",
+   "era": "",
+   "plan": "",
+   "from": "",
+   "story": "",
+   "ask": "",
+   "video": "https://drive.google.com/file/d/1ixZq5po9M_eR7UJMTOJBonkHqoa0ed7m/view?usp=sharing",
+   "audio": "",
+   "link3d": "",
+   "drive": "https://drive.google.com/file/d/1ixZq5po9M_eR7UJMTOJBonkHqoa0ed7m/view?usp=sharing",
+   "cls": [
+    "l5d20a2"
+   ],
+   "tc": [],
+   "keeper": "",
+   "her": "",
+   "photo": "",
+   "photos": [],
+   "photoAlt": "",
+   "sample": false
+  },
+  {
+   "id": "emx1sj088",
+   "room": "khoanh-khac",
+   "art": "sach",
+   "name": "Ngày hội văn hóa Việt nam",
+   "era": "Tháng 11/2026",
+   "plan": "Ngày hội văn hóa Việt nam",
+   "from": "lớp 3-4 tuổi Hương Sen",
+   "story": "",
+   "ask": "",
+   "video": "",
+   "audio": "",
+   "link3d": "",
+   "drive": "",
+   "cls": [
+    "l5d20a2"
+   ],
+   "tc": [
+    "TC1"
+   ],
+   "keeper": "",
+   "her": "",
+   "photo": "",
+   "photos": [],
+   "photoAlt": "",
+   "sample": false
+  },
+  {
+   "id": "emx1slj0v",
+   "room": "khoanh-khac",
+   "art": "sach",
+   "name": "Chơi: kéo co",
+   "era": "",
+   "plan": "",
+   "from": "",
+   "story": "",
+   "ask": "",
+   "video": "",
+   "audio": "",
+   "link3d": "",
+   "drive": "https://drive.google.com/file/d/1YegRoBPQni-1it8fOvfd0_bp6yFXSQ-2/view?usp=drive_link",
+   "cls": [
+    "l5d20a2"
+   ],
+   "tc": [
+    "TC1"
+   ],
+   "keeper": "",
+   "her": "",
+   "photo": "",
+   "photos": [],
+   "photoAlt": "",
+   "sample": false
+  },
+  {
+   "id": "emx401org",
+   "room": "khoanh-khac",
+   "art": "sach",
+   "name": "Bò trui qua dây",
+   "era": "30/11/2026",
+   "plan": "Bò trụi dưới dây",
+   "from": "Nhóm trẻ 24-36 tháng B trường chính",
+   "story": "Bò trui qua dây",
+   "ask": "",
+   "video": "",
+   "audio": "",
+   "link3d": "",
+   "drive": "",
+   "cls": [
+    "l5f4f02"
+   ],
+   "tc": [],
+   "keeper": "",
+   "her": "",
+   "photo": "anh/4fee27578abd81491a8e.jpg",
+   "photos": [
+    "anh/4fee27578abd81491a8e.jpg",
+    "anh/9152daac7b8b695496d4.jpg",
+    "anh/f447e29cb4c2aeff0040.jpg",
+    "anh/4ce107e7bcfaa616d893.jpg",
+    "anh/e538d2e86b69382e7ddd.jpg",
+    "anh/e147f30a65ab34ee5348.jpg",
+    "anh/d1e3aab87f00dc307ef8.jpg",
+    "anh/682264f3a13c22494c6c.jpg",
+    "anh/488191e0836a368958cd.jpg",
+    "anh/f5eeb5d7b36c12f2c647.jpg",
+    "anh/9b763d37bb5992112fec.jpg",
+    "anh/7e77325d2c6d86797a23.jpg"
+   ],
+   "photoAlt": "Bò trui qua dây",
+   "sample": false
   }
  ],
  "timeline": [
