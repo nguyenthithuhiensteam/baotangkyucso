@@ -11855,6 +11855,47 @@
    ],
    "photoAlt": "Bò trui qua dây",
    "sample": false
+  },
+  {
+   "id": "emx5g5o1i",
+   "room": "khoanh-khac",
+   "art": "ao",
+   "name": "Bé tự cất đồ cá nhân, tự cởi áo mặc áo mùa đông",
+   "era": "Tháng 12/2026",
+   "plan": "Bé tự cất đồ cá nhân, tự cởi áo mặc áo mùa đông",
+   "from": "Lớp 3 - 4 tuổi A1",
+   "story": "Bé tự cất đồ cá nhân, tự cởi áo mặc áo mùa đông. Mỗi ngày đến lớp là con được học mọi điều mới, kỹ năng tự phục vụ cá nhân khi bé lên 3 tuổi được rèn luyện mỗi ngày.",
+   "ask": "Hôm nay các con được chăm sóc những gì? Các cô rèn cho các bạn những kỹ năng gì?",
+   "video": "",
+   "audio": "",
+   "link3d": "",
+   "drive": "",
+   "cls": [
+    "l92c638"
+   ],
+   "tc": [
+    "TC1",
+    "TC2",
+    "TC3",
+    "MR2",
+    "TC4",
+    "TC5",
+    "TC6",
+    "TC7",
+    "TC8",
+    "TC9"
+   ],
+   "keeper": "Cha mẹ",
+   "her": "",
+   "photo": "anh/888f8e197c9f3b95c802.jpg",
+   "photos": [
+    "anh/888f8e197c9f3b95c802.jpg",
+    "anh/f7ac3b2aeb4a54a16e16.jpg",
+    "anh/7724568d065febabb7d2.jpg",
+    "anh/de089ee5c55d9841481c.jpg"
+   ],
+   "photoAlt": "Bé tự cất đồ cá nhân, tự cởi áo mặc áo mùa đông",
+   "sample": true
   }
  ],
  "timeline": [
