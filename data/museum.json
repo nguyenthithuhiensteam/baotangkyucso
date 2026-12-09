@@ -13302,7 +13302,7 @@
    "cls": "l5f4f02",
    "room": "khoanh-khac",
    "date": "2026-12-09",
-   "text": "Dạy hát con gà trống \nTCAN: Tiếng hát ở đâu",
+   "text": "Dạy hát:  Con gà trống \nTCAN: Tiếng hát ở đâu",
    "photos": [
     "anh/799c73dfdd4e3c4ca897.jpg",
     "anh/3f009cdf414414640503.jpg",
@@ -13313,7 +13313,8 @@
    ],
    "by": "Trần Thị Bích Hoàn",
    "byUser": "tranhoannt",
-   "at": "2026-12-09T02:53:49.071Z"
+   "at": "2026-12-09T02:53:49.071Z",
+   "edited": "2026-12-09"
   }
  ]
 }
