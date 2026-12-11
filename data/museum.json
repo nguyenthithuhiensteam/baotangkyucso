@@ -11896,6 +11896,31 @@
    ],
    "photoAlt": "Bé tự cất đồ cá nhân, tự cởi áo mặc áo mùa đông",
    "sample": true
+  },
+  {
+   "id": "emxiaz2uj",
+   "room": "khoanh-khac",
+   "art": "khoc",
+   "name": "Thơ : Gà gáy",
+   "era": "10/12/2026",
+   "plan": "Ngày 10/12/2026",
+   "from": "Lớp 24-36 tháng cơm B trường chính",
+   "story": "Thơ : Gà gáy",
+   "ask": "Thơ : Gà gáy",
+   "video": "",
+   "audio": "",
+   "link3d": "",
+   "drive": "",
+   "cls": [
+    "l5f4f02"
+   ],
+   "tc": [],
+   "keeper": "",
+   "her": "",
+   "photo": "",
+   "photos": [],
+   "photoAlt": "",
+   "sample": false
   }
  ],
  "timeline": [
