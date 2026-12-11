@@ -11921,6 +11921,34 @@
    "photos": [],
    "photoAlt": "",
    "sample": false
+  },
+  {
+   "id": "emxcsvxki",
+   "room": "khoanh-khac",
+   "art": "sach",
+   "name": "Bé xếp hàng rào.",
+   "era": "Tháng 12/2026",
+   "plan": "",
+   "from": "Lớp 25- 36 tháng A",
+   "story": "",
+   "ask": "Hôm nay chúng mình được xếp hàng rào bằng gì vậy các con?",
+   "video": "",
+   "audio": "",
+   "link3d": "",
+   "drive": "",
+   "cls": [
+    "l9f51b7"
+   ],
+   "tc": [],
+   "keeper": "",
+   "her": "",
+   "photo": "anh/f6e4d741f99f49e7bad3.jpg",
+   "photos": [
+    "anh/f6e4d741f99f49e7bad3.jpg",
+    "anh/b09d30e74a69adfe8be7.jpg"
+   ],
+   "photoAlt": "Bé chơi với xích đu",
+   "sample": false
   }
  ],
  "timeline": [
