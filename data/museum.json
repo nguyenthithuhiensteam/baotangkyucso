@@ -11824,7 +11824,7 @@
    "art": "sach",
    "name": "Bò trui qua dây",
    "era": "30/11/2026",
-   "plan": "Bò trụi dưới dây",
+   "plan": "Bò chui dưới dây",
    "from": "Nhóm trẻ 24-36 tháng B trường chính",
    "story": "Bò trui qua dây",
    "ask": "",
@@ -11853,7 +11853,7 @@
     "anh/9b763d37bb5992112fec.jpg",
     "anh/7e77325d2c6d86797a23.jpg"
    ],
-   "photoAlt": "Bò trui qua dây",
+   "photoAlt": "Bò chui dưới dây",
    "sample": false
   },
   {
@@ -11949,6 +11949,97 @@
    ],
    "photoAlt": "Bé chơi với xích đu",
    "sample": false
+  },
+  {
+   "id": "emxcsqv6y",
+   "room": "khoanh-khac",
+   "art": "sach",
+   "name": "Ngày hội dinh dưỡng của bé.",
+   "era": "Tháng 12/2026",
+   "plan": "",
+   "from": "Lớp 25- 36 tháng A",
+   "story": "",
+   "ask": "Hôm nay chúng mình đã được chơi những đồ chơi gì?",
+   "video": "",
+   "audio": "",
+   "link3d": "",
+   "drive": "",
+   "cls": [
+    "l9f51b7"
+   ],
+   "tc": [],
+   "keeper": "",
+   "her": "",
+   "photo": "anh/55c5967cb9d90308f412.jpg",
+   "photos": [
+    "anh/55c5967cb9d90308f412.jpg",
+    "anh/ab50088df2ccf92757e2.jpg"
+   ],
+   "photoAlt": "Bé chơi với xích đu",
+   "sample": false
+  },
+  {
+   "id": "emxcx89qg",
+   "room": "khoanh-khac",
+   "art": "sach",
+   "name": "Bé thích đến lớp",
+   "era": "",
+   "plan": "",
+   "from": "Nhóm trẻ 25 - 36 Tháng D",
+   "story": "Thứ 6 tuần trước",
+   "ask": "",
+   "video": "",
+   "audio": "",
+   "link3d": "",
+   "drive": "",
+   "cls": [
+    "lb0bde3"
+   ],
+   "tc": [],
+   "keeper": "",
+   "her": "",
+   "photo": "anh/5fda24d0ff23ea016fde.jpg",
+   "photos": [
+    "anh/5fda24d0ff23ea016fde.jpg",
+    "anh/e7d0c5eeb19f8ce5eb11.jpg",
+    "anh/317475b73726e4d831e4.jpg"
+   ],
+   "photoAlt": "Các bé say sưa hoạt động",
+   "sample": false
+  },
+  {
+   "id": "emxd0pywl",
+   "room": "khoanh-khac",
+   "art": "sach",
+   "name": "Giờ thể dục sáng tại lớp của bé A1",
+   "era": "",
+   "plan": "Giờ thể dục sáng tại lớp của bé A1",
+   "from": "",
+   "story": "Mỗi ngày đến lớp là một ngày vui. Sáng đến thứ 2 đầu tuần bé được học cùng các cô giáo tiết thể dục \"Tung bóng lên cao và bắt bóng\". Các bạn hứng thú tham gia cùng cô và chú ý trong hoạt động.",
+   "ask": "Hôm nay các con được học những gì?",
+   "video": "",
+   "audio": "",
+   "link3d": "",
+   "drive": "",
+   "cls": [
+    "l92c638"
+   ],
+   "tc": [
+    "TC1",
+    "TC2",
+    "TC3",
+    "TC4",
+    "TC5",
+    "TC6",
+    "TC8",
+    "TC9"
+   ],
+   "keeper": "Cha mẹ",
+   "her": "",
+   "photo": "",
+   "photos": [],
+   "photoAlt": "",
+   "sample": true
   }
  ],
  "timeline": [
