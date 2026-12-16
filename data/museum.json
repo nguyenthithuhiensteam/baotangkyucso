@@ -119,7 +119,25 @@
    {
     "id": "l92c638",
     "name": "MG 3–4 tuổi A1",
-    "site": "Trường chính"
+    "site": "Trường chính",
+    "intro": {
+     "text": "Các bé lớp mẫu giáo 3–4 tuổi Trường Mầm non Nông Tiến là những bông hoa nhỏ đáng yêu, hồn nhiên và tràn đầy niềm vui. Mỗi ngày đến trường, các con được cô giáo yêu thương, chăm sóc và đồng hành trong từng hoạt động học tập, vui chơi, khám phá thế giới xung quanh. Qua những giờ học bổ ích, những bài hát vui tươi, trò chơi thú vị và hoạt động sáng tạo, các bé dần hình thành kỹ năng giao tiếp, sự tự tin, tính tự lập và tình yêu thương bạn bè. Trường Mầm non Nông Tiến chính là ngôi nhà thứ hai, nơi chắp cánh cho những ước mơ tuổi thơ, giúp các con mỗi ngày một lớn khôn, khỏe mạnh và hạnh phúc. ❤️",
+     "teachers": "Nguyễn Thị Quỳnh",
+     "kids": "12 Bé trai 10 Bé gái",
+     "motto": "Lớp 3 - 4 tuôỉ A1 với hoạt động \"Bé với làn điệu dân ca\"",
+     "photo": "",
+     "video": "",
+     "staff": [
+      {
+       "name": "Nguyễn Thị Quỳnh",
+       "role": "",
+       "note": "",
+       "photo": ""
+      }
+     ],
+     "by": "Nguyễn Thị Quỳnh",
+     "at": "2026-12-16"
+    }
    },
    {
     "id": "lc8a1a7",
