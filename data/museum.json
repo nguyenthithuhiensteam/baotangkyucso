@@ -12058,6 +12058,123 @@
    "photos": [],
    "photoAlt": "",
    "sample": true
+  },
+  {
+   "id": "emxju4nrx",
+   "room": "khoanh-khac",
+   "art": "sach",
+   "name": "Tạo hình con vịt",
+   "era": "Tháng 12/2026",
+   "plan": "",
+   "from": "Lớp 25- 36 tháng A",
+   "story": "",
+   "ask": "Con vịt dán màu gì?",
+   "video": "https://drive.google.com/file/d/1-9B8xPSa9-MHvRTle6nPtrTky8_S0REa/view?usp=sharing",
+   "audio": "",
+   "link3d": "",
+   "drive": "",
+   "cls": [
+    "l9f51b7"
+   ],
+   "tc": [],
+   "keeper": "",
+   "her": "",
+   "photo": "anh/825c48d6591e6c4d8690.jpg",
+   "photos": [
+    "anh/825c48d6591e6c4d8690.jpg"
+   ],
+   "photoAlt": "Bé chơi với xích đu",
+   "sample": false
+  },
+  {
+   "id": "emxq7w4hm",
+   "room": "khoanh-khac",
+   "art": "sach",
+   "name": "Hoạt động học: Tô màu robot Mẫu",
+   "era": "",
+   "plan": "",
+   "from": "",
+   "story": "",
+   "ask": "",
+   "video": "",
+   "audio": "",
+   "link3d": "",
+   "drive": "",
+   "cls": [
+    "l5d20a2"
+   ],
+   "tc": [],
+   "keeper": "",
+   "her": "",
+   "photo": "",
+   "photos": [],
+   "photoAlt": "",
+   "sample": false
+  },
+  {
+   "id": "emxy4eiqp",
+   "room": "di-san",
+   "art": "sach",
+   "name": "Hoạt động trải nghiệm ngày quân đội nhân dân Việt Nam 22/12",
+   "era": "Ngày 22/12",
+   "plan": "Hoạt động trải nghiệm ngày quân đội nhân dân Việt Nam 22/12",
+   "from": "Cơm B trường chính",
+   "story": "Hoạt động trải nghiệm ngày quân đội nhân dân Việt Nam 22/12",
+   "ask": "",
+   "video": "",
+   "audio": "",
+   "link3d": "",
+   "drive": "",
+   "cls": [
+    "l5f4f02"
+   ],
+   "tc": [],
+   "keeper": "",
+   "her": "",
+   "photo": "anh/b0bd2a9dded7bc98d819.jpg",
+   "photos": [
+    "anh/b0bd2a9dded7bc98d819.jpg",
+    "anh/cbe2e80bc3e40d3955ae.jpg",
+    "anh/858d487ab17b5ce84694.jpg",
+    "anh/995d9cb668bc1c052a01.jpg",
+    "anh/efe6269f75e2c014b288.jpg",
+    "anh/242e504dcd6eb03f2829.jpg",
+    "anh/10d112cf302c713ce943.jpg",
+    "anh/8617bab1245dad27ebf2.jpg",
+    "anh/79fa8174ca2843332928.jpg"
+   ],
+   "photoAlt": "",
+   "sample": false
+  },
+  {
+   "id": "emy0xte68",
+   "room": "khoanh-khac",
+   "art": "sach",
+   "name": "Tạo hình con vịt",
+   "era": "Tháng 12/2026",
+   "plan": "Ngầy quân đội nhân sân Việt Nam 22/12",
+   "from": "Lớp 25- 36 tháng A",
+   "story": "",
+   "ask": "",
+   "video": "",
+   "audio": "",
+   "link3d": "",
+   "drive": "",
+   "cls": [
+    "l9f51b7"
+   ],
+   "tc": [],
+   "keeper": "",
+   "her": "",
+   "photo": "anh/272e80b0a3a3f4463fbb.jpg",
+   "photos": [
+    "anh/272e80b0a3a3f4463fbb.jpg",
+    "anh/c3cebf6c5ecd957c5be5.jpg",
+    "anh/717768e6ab25e1b657bc.jpg",
+    "anh/0b6ff0d21cedcf8e446d.jpg"
+   ],
+   "photoAlt": "Bé chơi với xích đu",
+   "sample": false
   }
  ],
  "timeline": [
