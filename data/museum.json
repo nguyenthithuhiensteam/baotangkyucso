@@ -336,7 +336,31 @@
    {
     "id": "lc16f31",
     "name": "Nhà trẻ 25–36 tháng A Tràng Đà",
-    "site": "Phân hiệu Tràng Đà"
+    "site": "Phân hiệu Tràng Đà",
+    "intro": {
+     "text": "Chào mừng mọi người đến với ngôi nhà nhỏ của chúng mình – lớp Nhà trẻ 25–36 tháng A, PH Tràng Đà!\n\nLớp có 19 bạn nhỏ đáng yêu, gồm 12 bé gái và 7 bé trai. Mỗi bé mang một tính cách riêng: có bạn vui vẻ, hoạt bát, có bạn dịu dàng, tình cảm, có bạn mạnh dạn, tự tin, cũng có bạn còn chút nhút nhát. Nhưng tất cả đều cùng nhau tạo nên một tập thể đáng yêu và tràn ngập tiếng cười.\n\nĐồng hành cùng các con là hai cô giáo Nguyễn Thị Thu Phương (sinh năm 1991) và Chu Thanh Huệ (sinh năm 1986). Hai cô luôn tận tâm, yêu nghề, mến trẻ, dành trọn tình yêu thương và sự chăm sóc cho từng em bé.\n\nKhông gian lớp học được trang trí sinh động, nhiều màu sắc với các góc hoạt động phong phú, đồ dùng, đồ chơi được sắp xếp khoa học, vừa tầm với của trẻ.\n\nĐặc biệt, lớp luôn thực hiện quan điểm giáo dục lấy trẻ làm trung tâm, tạo cơ hội cho các con được vui chơi, trải nghiệm, khám phá và phát huy khả năng của bản thân.\n\nVới phương châm “Mỗi ngày đến trường là một ngày vui”, hai cô mong muốn mang đến cho các con một ngôi nhà thứ hai thật an toàn, hạnh phúc và ngập tràn yêu thương.\n\n❤️ 19 em bé – 2 cô giáo – Một mái nhà chung đầy ắp yêu thương!",
+     "teachers": "Nguyễn Thị Thu Phương, Chu Thanh Huệ",
+     "kids": "19 bé. trong đó 12 bé gái và 7",
+     "motto": "Nhóm/lớp: 25 - 36 tháng A (PH Tràng Đà)",
+     "photo": "",
+     "video": "",
+     "staff": [
+      {
+       "name": "Nguyễn Thị Thu Phương",
+       "role": "Giáo viên chủ nhiệm",
+       "note": "Cô Nguyễn Thị Thu Phương, sinh năm 1991, là một giáo viên mầm non với 12 năm kinh nghiệm công tác trong ngành giáo dục. Với lòng yêu nghề, mến trẻ và tinh thần trách nhiệm, cô luôn tận tâm trong công việc chăm sóc, nuôi dưỡng và giáo dục trẻ.  Trong suốt những năm tháng gắn bó với nghề, cô luôn khôn",
+       "photo": "anh/0153bcab497b00f824a2.jpg"
+      },
+      {
+       "name": "Chu Thanh Huệ",
+       "role": "Giáo viên",
+       "note": "Cô Chu Thanh Huệ, sinh năm 1986, là một giáo viên mầm non với 20 năm gắn bó và công tác trong ngành giáo dục. Trải qua nhiều năm tận tụy với nghề, cô luôn giữ trong mình tình yêu thương trẻ thơ, lòng nhiệt huyết và tinh thần trách nhiệm cao.  Với kinh nghiệm và sự tận tâm, cô luôn ân cần chăm sóc, k",
+       "photo": "anh/1cd50142b1efe06042db.jpg"
+      }
+     ],
+     "by": "Nguyễn Thị Thu Phương",
+     "at": "2026-12-31"
+    }
    },
    {
     "id": "l1b3ceb",
